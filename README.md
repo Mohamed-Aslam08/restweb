@@ -28,7 +28,7 @@ Validate the HTML code.
 Publish the website in Localhost.
 
 ## PROGRAM:
-'''
+```
 home.html
 
 <html>
@@ -127,6 +127,9 @@ footer
   bottom: 0;
   position: absolute;
 }
+
+
+
 
 menu.html
 
@@ -453,7 +456,7 @@ footer
 
 }    
 
-'''
+```
 
 
 ## OUTPUT:
