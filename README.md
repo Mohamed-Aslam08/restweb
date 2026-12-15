@@ -436,20 +436,22 @@ p
 
 
 ## OUTPUT:
-Home
+Home:
 ![alt text](image-5.png)
 
 
-menu
+
+menu:
 ![alt text](image-6.png)
 
 
-admin
+admin:
 ![alt text](image-7.png)
 
 
-contact
+contact:
 ![alt text](image-8.png)
+
 
  
 
